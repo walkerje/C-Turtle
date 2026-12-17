@@ -2385,7 +2385,7 @@ namespace cturtle {
                      Takes a literal color name as an input.
       \param name The name of the color from which to derive value.
       \sa fromName()*/
-    Color::Color(const std::string& name) {
+    inline Color::Color(const std::string& name) {
         const Color c = fromName(name);
         r = c.r;
         g = c.g;
